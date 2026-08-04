@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Linhao Liu 
 
-<!--
-**P311/P311** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer in Toronto. 5+ years across enterprise infrastructure software (Dell VPLEX, Moogsoft AIOps).
 
-Here are some ideas to get you started:
+Day to day I'm the technical contact for customers running Moogsoft in production - diagnosing integration failures, tracing issues to product defects, and building internal tooling (LLM-powered ticket retrieval, log diagnostics) so the support team can get there faster.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Off hours: Anthropic certification track - MCP servers, multi-tool agents, RAG. Landing here soon.
+
+Also on GitHub: cloud-native event analytics on Kubernetes, and research tooling for analyzing GitHub hard forks.
+
+**Stack:** Python, TypeScript, Java, Go, SQL - Flask, Node.js, React, Angular - PostgreSQL, MongoDB, Qdrant - AWS, Docker, Kubernetes
+
+MEng ECE @ University of Toronto (exp. 2027) | HBSc Computer Science & Statistics, UofT | AWS Certified Developer - Associate
+
+[LinkedIn](https://www.linkedin.com/in/linhao-liu/) | linhao.liu98@gmail.com
