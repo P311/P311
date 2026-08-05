@@ -4,7 +4,7 @@ Software engineer in Toronto. 5+ years across enterprise infrastructure software
 
 Day to day I'm the technical contact for customers running Moogsoft in production - diagnosing integration failures, tracing issues to product defects, and building internal tooling (LLM-powered ticket retrieval, log diagnostics) so the support team can get there faster.
 
-Off hours: Anthropic certification track - MCP servers, multi-tool agents, RAG. Landing here soon.
+Off hours I build in the open: hybrid retrieval (BM25 + vector) with real eval harnesses, multi-tool agents, and an MCP server. Landing here soon.
 
 Also on GitHub: cloud-native event analytics on Kubernetes, and research tooling for analyzing GitHub hard forks.
 
